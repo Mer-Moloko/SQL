@@ -180,13 +180,7 @@ SELECT 'orders',            COUNT(*) FROM orders
 UNION ALL
 SELECT 'order_items',       COUNT(*) FROM order_items;
 
-/* РЕАЛЬНЫЙ ВЫВОД СУБД (вставьте свой после запуска):
-   customers: 6
-   baristas: 5
-   menu_items: 7
-   menu_items_backup: 7
-   orders: 15
-   order_items: 18
+/* РЕАЛЬНЫЙ ВЫВОД СУБД В СКРИНАХ
 */
 
 
